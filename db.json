@@ -1,0 +1,37 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Getting Started with Modern React Hooks and Clean State Architecture",
+      "author": "Aarav Sharma",
+      "category": "React",
+      "createdAt": "2026-12-08T10:15:00.000Z",
+      "updatedAt": "2026-12-08T10:15:00.000Z",
+      "content": "React Hooks transformed how developers organize UI logic, reuse stateful behavior, and build maintainable single-page applications. When designing components, keeping state as local as possible while lifting shared concerns cleanly avoids unnecessary complexity.\n\nStart by separating presentation components from data-fetching hooks. When working with REST APIs via Axios, always track loading, error, and empty states explicitly so users receive immediate visual feedback instead of blank screens.\n\nFinally, keep forms predictable with controlled inputs, clear validation rules, and sensible defaults.",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": ""
+    },
+    {
+      "id": 2,
+      "title": "Building Fast Mock REST APIs with JSON Server and Axios",
+      "author": "Meera Nair",
+      "category": "Backend & APIs",
+      "createdAt": "2026-12-11T14:30:00.000Z",
+      "updatedAt": "2026-12-11T14:30:00.000Z",
+      "content": "Rapid frontend prototyping often stalls while waiting for backend endpoints to be finalized. JSON Server solves this by turning a simple db.json file into a full REST API supporting GET, POST, PUT, PATCH, and DELETE operations in seconds.\n\nPaired with Axios interceptors and clean service modules, you can build realistic CRUD workflows, simulate network latency, test error recovery banners, and verify keyword search queries without spinning up a full database server.",
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+    },
+    {
+      "id": 3,
+      "title": "Designing Accessible Media-Rich Blog Layouts",
+      "author": "Rohan Verma",
+      "category": "UI/UX Design",
+      "createdAt": "2026-12-13T09:00:00.000Z",
+      "updatedAt": "2026-12-13T09:00:00.000Z",
+      "content": "Great technical articles combine concise writing with illustrative visuals and short walkthrough clips. Enforcing a clear word ceiling—such as 1,000 words per post—encourages crisp storytelling and scannable sections.\n\nAlways provide alt text or clean fallback handling for remote media, ensure sufficient color contrast across cards and badges, and make modals keyboard-friendly for every reader.",
+      "imageUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": ""
+    }
+  ]
+}
